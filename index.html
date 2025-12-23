@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merry Christmas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas&family=Poppins&display=swap" rel="stylesheet">
+  <style>
+button {
+  background: #b11226;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 20px;
+}
+button {
+  padding: 14px 24px;
+  font-size: 1.05em;
+}
+
+.snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10%;
+  color: #ffffff;
+  opacity: 0.9;
+  user-select: none;
+  text-shadow: 0 0 8px rgba(255,255,255,0.8);
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) translateX(50px);
+  }
+}
+
+button:hover {
+  background: #8e0f1e;
+}
+    body {
+   background: linear-gradient(to bottom, #0b1d2d, #163a5f);
+  color: #f1f5f9;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+    font-family: 'Mountains of Christmas', cursive;
+    font-size: clamp(2em, 6vw, 3em);
+    color: #b11226;
+    margin: 20px 0;
+    }
+    .card {
+    background: rgba(255, 255, 255, 0.95);
+  color: #1f7a4f;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+p {
+  line-height: 1.7;
+  margin: 8px 0;
+  font-size: 1em;
+}
+@media (max-width: 480px) {
+  p {
+    font-size: 0.95em;
+  }
+}
+.card {
+  max-width: 600px;
+  width: 100%;
+  margin: auto;
+  padding: 25px;
+}
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+    border-radius: 12px;
+  }
+}
+
+
+  </style>
+</head>
+<script>
+  function reveal() {
+    document.getElementById("secret").style.display = "block";
+  }
+
+</script>
+
+<body>
+  <div class="snow"></div>
+  <div class="card">
+
+    <h1>Merry Christmas, Amber! 🎄</h1>
+
+    <p>I thought of making you a little website</p>
+    <p>para medyo nakakaiba HAHAHAHAHA</p>
+
+    <h1>~ Ang cool noh? hahaha ~</h1>
+
+    <p>ako gumawa... halos</p>
+    <p>nag-tutorial ako HAHAHAHA</p>
+    <p>ang hirap intindihinnn hahaha</p>
+    <p>pero kinaya namann</p>
+    <p>atleast may review na ako para next year haha</p>
+
+    <h1>~ Pero alam mo... ~</h1> 
+
+    <p>di ko ramdam yung pasko</p>
+    <p>or atleast akala ko ramdam ko, then nawala siguro</p>
+    <p>nasa mindanao na siguro kayo neto...</p>
+
+    <h1>~ so para saan nga ba ito? ~</h1>
+
+    <p>on christmas eve, alam kong mabubusy ako</p>
+    <p>maghahanda and all, at dahil nasa baba ako</p>
+    <p>hindi kita agad machachat pagsapit ng pasko</p>
+    <p>so sana mabuksan mo toh in time hahahaha</p>
+    <p>basta, ako unang bumati sayo HAHAHAHAHA</p>
+    <p>since wala namang pasok at wala rin akong maibibigay</p>
+    <p>nagsulat nalang ako ng christmas letter HAHAHAHA</p>
+    <p>kasi i just wanted to wish you...</p>
+
+    <h1>✨ An Amazing And Wonderful Christmas Celebration!!!🎉 ✨</h1>
+
+<button onclick="reveal()">🎁 Pindutin moko hehe</button>
+<p id="secret" style="display:none;">
+    I hope you enjoy christmas and it's festivities,
+    kasi if i could wish for something
+    it would be to celebrate it with you.
+    Dahil kahit malayo tayo sa isa't isa
+    nagawa mo parin maging star ng pasko ko ❤️
+    </p>
+
+    <p>This webpage is just for you.</p>
+    <p>Thank you for being part of my year.</p>
+    
+  </div>
+<script>
+  const snowContainer = document.querySelector('.snow');
+  const snowflakes = 40; // adjust for more/less snow
+
+  for (let i = 0; i < snowflakes; i++) {
+    const flake = document.createElement('div');
+    flake.classList.add('snowflake');
+    const flakes = ['❄', '❅', '❆'];
+    flake.textContent = flakes[Math.floor(Math.random() * flakes.length)];
+
+    const size = Math.random() * 36 + 14;
+    flake.style.fontSize = size + 'px';
+
+    flake.style.left = Math.random() * 100 + 'vw';
+    flake.style.animationDuration = Math.random() * 10 + 10 + 's';
+    flake.style.animationDelay = Math.random() * -20 + 's';
+    flake.style.opacity = Math.random();
+
+    snowContainer.appendChild(flake);
+  }
+</script>
+</body>
+</html>
